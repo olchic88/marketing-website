@@ -20,11 +20,6 @@
   cursor: pointer;
 }
 
-.navbar-logo a:focus {
-  box-shadow: 0px 0px 0px 4px rgba(68, 76, 231, 0.12);
-  border-radius: 4px;
-}
-
 .button-sidebar-open,
 .button-sidebar-close {
   color: var(--color-secondary);
@@ -40,8 +35,8 @@
   display: block;
 }
 
-.button-sidebar-open:focus,
-.button-sidebar-close:focus {
+.button-sidebar-open:focus-visible,
+.button-sidebar-close:focus-visible {
   box-shadow: 0px 0px 0px 4px rgba(68, 76, 231, 0.12);
 }
 

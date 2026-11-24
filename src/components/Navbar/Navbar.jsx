@@ -27,7 +27,7 @@ export default function Navbar({ navbarLinks, logoTo }) {
     <>
       <nav className="navbar">
         <div className="navbar-logo">
-          <Link to={logoTo}>
+          <Link to={logoTo} className="link">
             <img src={logo} alt="Abstractly's logo" width={112} height={32} />
           </Link>
         </div>
@@ -76,7 +76,7 @@ export default function Navbar({ navbarLinks, logoTo }) {
       <nav id="sidebar" className={`${isOpen ? "open" : ""}`}>
         <div className="sidebar-header">
           <div className="navbar-logo">
-            <Link to={logoTo}>
+            <Link to={logoTo} className="link">
               <img src={logo} alt="Abstractly's logo" width={112} height={32} />
             </Link>
           </div>
