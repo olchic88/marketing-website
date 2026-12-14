@@ -91,8 +91,8 @@ export default function MarketingLandingPage() {
                                 presentations."
         src={prism}
         alt="Colorful abstract geometric shapes"
-        width={696}
-        height={526}
+        width={1392}
+        height={1052}
         primaryButtonText="See pricing"
         primaryButtonTo="/pricing"
         secondaryButtonText="Learn more"

@@ -62,8 +62,8 @@ export default function AboutUsPage() {
         description="As a lean, passionate team, we've made something that most would think is impossible - premium abstract images for free and for all."
         src={prism}
         alt="Colorful abstract geometric shapes"
-        width={696}
-        height={526}
+        width={1392}
+        height={1052}
         primaryButtonText="See pricing"
         primaryButtonTo="/pricing"
         secondaryButtonText="Features"
