@@ -1,9 +1,8 @@
-import { Link } from "react-router";
-import "./heroSectionFeatureBullets.css";
+import "./heroSectionFeatures.css";
 import Button from "../../ui/Button/Button";
 import { CheckIcon } from "../../icons";
 
-export default function HeroSectionFeatureBullets({
+export default function HeroSectionFeatures({
   title,
   bullets,
   src,
@@ -16,10 +15,10 @@ export default function HeroSectionFeatureBullets({
   secondaryButtonTo,
 }) {
   return (
-    <section className="hero-section-feature-bullets">
-      <div className="hero-feature-bullets-content">
-        <h1 className="hero-feature-bullets-title">{title}</h1>
-        <ul className="hero-feature-bullets">
+    <section className="hero-section-features">
+      <div className="hero-features-content">
+        <h1 className="hero-features-title">{title}</h1>
+        <ul className="hero-features-bullets">
           {bullets.map((bullet) => (
             <li key={bullet.id}>
               <CheckIcon />
@@ -27,8 +26,8 @@ export default function HeroSectionFeatureBullets({
             </li>
           ))}
         </ul>
-        <div className="hero-feature-bullets-actions">
-          <div className="hero-feature-bullets-actions-btn">
+        <div className="hero-features-actions">
+          <div className="hero-features-actions-btn">
             <Button
               variant="secondary"
               size="xl"
@@ -38,7 +37,7 @@ export default function HeroSectionFeatureBullets({
               {secondaryButtonText}
             </Button>
           </div>
-          <div className="hero-feature-bullets-actions-btn">
+          <div className="hero-features-actions-btn">
             <Button variant="primary" size="xl" as="link" to={primaryButtonTo}>
               {primaryButtonText}
             </Button>
@@ -47,7 +46,7 @@ export default function HeroSectionFeatureBullets({
       </div>
       <img
         src={src}
-        className="hero-feature-bullets-banner"
+        className="hero-features-banner"
         alt={alt}
         width={width}
         height={height}

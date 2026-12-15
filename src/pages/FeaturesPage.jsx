@@ -2,8 +2,8 @@ import { useScrollToContact } from "../hooks/useScrollToContact";
 
 import PageMeta from "../components/PageMeta/PageMeta";
 
-import HeroSectionFeatureBullets from "../components/sections/HeroSectionFeatureBullets/HeroSectionFeatureBullets";
-import prismFeatureBullets from "../components/sections/HeroSectionFeatureBullets/prismFeatureBullets.webp";
+import HeroSectionFeatures from "../components/sections/HeroSectionFeatures/HeroSectionFeatures";
+import prismFeatureBullets from "../components/sections/HeroSectionFeatures/prismFeatureBullets.webp";
 
 import FeatureSectionGrid from "../components/sections/FeatureSectionGrid/FeatureSectionGrid";
 import { featureSectionGridData } from "../components/sections/FeatureSectionGrid/featureSectionGridData";
@@ -30,7 +30,7 @@ export default function FeaturesPage() {
         url="https://YOUR-DOMAIN.com/features"
       />
 
-      <HeroSectionFeatureBullets
+      <HeroSectionFeatures
         title="Premium abstract images"
         bullets={[
           { id: 1, text: "Minimum 5K image resolution" },
@@ -39,8 +39,8 @@ export default function FeaturesPage() {
         ]}
         src={prismFeatureBullets}
         alt="Colorful abstract geometric shapes"
-        width={696}
-        height={526}
+        width={1392}
+        height={1052}
         primaryButtonText="See pricing"
         primaryButtonTo="/pricing"
         secondaryButtonText="Learn more"
