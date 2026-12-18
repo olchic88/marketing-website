@@ -1,9 +1,7 @@
 import unsplashLeft from "./unsplashLeft.webp";
 import unsplashRight from "./unsplashRight.webp";
 
-/* удалить первые три строки, тк они есть в SectionHeader? Используется пока что для Tailwind */
-
-export const featureSectionImageData = {
+export const featuresSectionImageData = {
   right: {
     supportingText: "High quality images",
     title: "For designers, by designers",
@@ -11,8 +9,8 @@ export const featureSectionImageData = {
       "Unleash boundless creativity with a large repository of images optimized for designers",
     image: unsplashRight,
     alt: "Colorful abstract geometric shapes",
-    width: 2304,
-    height: 4096,
+    width: 1600,
+    height: 2844,
     features: [
       {
         icon: (
@@ -72,8 +70,8 @@ export const featureSectionImageData = {
       "In a world where storytelling constantly evolves, don't let licensing and poor support hold you down",
     image: unsplashLeft,
     alt: "Colorful abstract geometric shapes",
-    width: 2304,
-    height: 4096,
+    width: 1600,
+    height: 2844,
     features: [
       {
         icon: (

@@ -10,8 +10,8 @@ import LogoMarqueeSection from "../components/sections/LogoMarqueeSection/LogoMa
 import { featureSectionGridData } from "../components/sections/FeatureSectionGrid/featureSectionGridData";
 import FeatureSectionGrid from "../components/sections/FeatureSectionGrid/FeatureSectionGrid";
 
-import FeatureSectionImage from "../components/sections/FeatureSectionImage/FeatureSectionImage";
-import { featureSectionImageData } from "../components/sections/FeatureSectionImage/featureSectionImageData";
+import FeaturesSectionImage from "../components/sections/FeaturesSectionImage/FeaturesSectionImage";
+import { featuresSectionImageData } from "../components/sections/FeaturesSectionImage/featuresSectionImageData";
 
 import PricingSectionTiers from "../components/sections/PricingSectionTiers/PricingSectionTiers";
 import {
@@ -103,8 +103,8 @@ export default function MarketingLandingPage() {
 
       <FeatureSectionGrid {...featureSectionGridData} />
 
-      <FeatureSectionImage side="right" {...featureSectionImageData.right} />
-      <FeatureSectionImage side="left" {...featureSectionImageData.left} />
+      <FeaturesSectionImage side="right" {...featuresSectionImageData.right} />
+      <FeaturesSectionImage side="left" {...featuresSectionImageData.left} />
 
       <PricingSectionTiers
         pricingSectionTiersData={pricingSectionTiersData}

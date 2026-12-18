@@ -8,8 +8,8 @@ import prismFeatureBullets from "../components/sections/HeroSectionFeatures/pris
 import FeatureSectionGrid from "../components/sections/FeatureSectionGrid/FeatureSectionGrid";
 import { featureSectionGridData } from "../components/sections/FeatureSectionGrid/featureSectionGridData";
 
-import FeatureSectionImage from "../components/sections/FeatureSectionImage/FeatureSectionImage";
-import { featureSectionImageData } from "../components/sections/FeatureSectionImage/featureSectionImageData";
+import FeaturesSectionImage from "../components/sections/FeaturesSectionImage/FeaturesSectionImage";
+import { featuresSectionImageData } from "../components/sections/FeaturesSectionImage/featuresSectionImageData";
 
 import TestimonialsSection from "../components/sections/TestimonialsSection/TestimonialsSection";
 import { testimonials } from "../components/sections/TestimonialsSection/testimonialsSectionData";
@@ -49,8 +49,8 @@ export default function FeaturesPage() {
 
       <FeatureSectionGrid {...featureSectionGridData} />
 
-      <FeatureSectionImage side="right" {...featureSectionImageData.right} />
-      <FeatureSectionImage side="left" {...featureSectionImageData.left} />
+      <FeaturesSectionImage side="right" {...featuresSectionImageData.right} />
+      <FeaturesSectionImage side="left" {...featuresSectionImageData.left} />
 
       <TestimonialsSection testimonials={testimonials} />
 
