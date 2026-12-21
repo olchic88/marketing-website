@@ -1,6 +1,6 @@
 import "./heroSectionFeatures.css";
 import Button from "../../ui/Button/Button";
-import { CheckIcon } from "../../icons";
+import { CheckCircleIcon } from "../../icons";
 
 export default function HeroSectionFeatures({
   title,
@@ -21,7 +21,7 @@ export default function HeroSectionFeatures({
         <ul className="hero-features-bullets">
           {bullets.map((bullet) => (
             <li key={bullet.id}>
-              <CheckIcon />
+              <CheckCircleIcon />
               {bullet.text}
             </li>
           ))}

@@ -45,7 +45,8 @@
   gap: 12px;
 }
 
-.hero-features-bullets li svg {
+.hero-features-bullets svg {
+  flex-shrink: 0;
   color: var(--icon-brand);
 }
 

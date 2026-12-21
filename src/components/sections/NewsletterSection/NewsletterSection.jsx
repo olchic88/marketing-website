@@ -1,7 +1,7 @@
 import { useState } from "react";
 import "./newsletterSection.css";
-import { CheckIcon } from "../../icons";
 import Button from "../../ui/Button/Button";
+import { CheckCircleIcon } from "../../icons";
 
 export default function NewsletterSection({
   title,
@@ -43,7 +43,7 @@ export default function NewsletterSection({
             {features.map((feature) => {
               return (
                 <li key={feature.id}>
-                  <CheckIcon />
+                  <CheckCircleIcon />
                   {feature.text}
                 </li>
               );
