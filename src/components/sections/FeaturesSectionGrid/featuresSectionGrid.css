@@ -1,11 +1,11 @@
-.feature-section-grid {
+.features-section-grid {
   display: flex;
   flex-direction: column;
   gap: 48px;
   padding: 48px 12px;
 }
 
-.feature-section-grid-features {
+.features-section-grid-features {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 32px;
@@ -13,7 +13,7 @@
   list-style: none;
 }
 
-.feature-section-grid-feature {
+.features-section-grid-feature {
   grid-column: span 4;
 
   display: flex;
@@ -22,7 +22,7 @@
   align-items: center;
 }
 
-.feature-section-grid-feature-content {
+.features-section-grid-feature-content {
   display: flex;
   flex-direction: column;
   gap: 8px;
@@ -30,7 +30,7 @@
   text-align: center;
 }
 
-.feature-section-grid-feature-icon {
+.features-section-grid-feature-icon {
   width: 48px;
   height: 48px;
   background-color: var(--bg-primary);
@@ -46,14 +46,14 @@
   flex-shrink: 0;
 }
 
-.feature-section-grid-feature-content-title {
+.features-section-grid-feature-content-title {
   font-size: 1.125rem;
   line-height: 1.75rem;
   font-weight: 600;
   color: var(--color-primary);
 }
 
-.feature-section-grid-feature-content-text {
+.features-section-grid-feature-content-text {
   font-size: 1rem;
   line-height: 1.5rem;
   font-weight: 400;
@@ -61,33 +61,33 @@
 }
 
 @media (min-width: 768px) {
-  .feature-section-grid {
+  .features-section-grid {
     gap: 64px;
     padding: 64px 16px;
   }
 
-  .feature-section-grid-features {
+  .features-section-grid-features {
     grid-template-columns: repeat(6, minmax(0, 1fr));
     grid-auto-rows: 1fr;
     align-items: start;
   }
 
-  .feature-section-grid-feature {
+  .features-section-grid-feature {
     grid-column: span 3;
   }
 }
 
 @media (min-width: 1440px) {
-  .feature-section-grid {
+  .features-section-grid {
     padding: 96px;
   }
 
-  .feature-section-grid-features {
+  .features-section-grid-features {
     grid-template-columns: repeat(12, minmax(0, 1fr));
     row-gap: 48px;
   }
 
-  .feature-section-grid-feature {
+  .features-section-grid-feature {
     grid-column: span 4;
   }
 }

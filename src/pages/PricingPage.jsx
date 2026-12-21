@@ -11,8 +11,8 @@ import {
 import FAQSection from "../components/sections/FAQSection/FAQSection";
 import { faqsPricing } from "../components/sections/FAQSection/faqPricingData";
 
-import FeatureSectionGrid from "../components/sections/FeatureSectionGrid/FeatureSectionGrid";
-import { featureSectionGridData } from "../components/sections/FeatureSectionGrid/featureSectionGridData";
+import FeaturesSectionGrid from "../components/sections/FeaturesSectionGrid/FeaturesSectionGrid";
+import { featuresSectionGridData } from "../components/sections/FeaturesSectionGrid/featuresSectionGridData";
 
 import TestimonialsSection from "../components/sections/TestimonialsSection/TestimonialsSection";
 import { testimonials } from "../components/sections/TestimonialsSection/testimonialsSectionData";
@@ -39,7 +39,7 @@ export default function PricingPage() {
 
       <FAQSection faqs={faqsPricing} onContactClick={scrollToContact} />
 
-      <FeatureSectionGrid {...featureSectionGridData} />
+      <FeaturesSectionGrid {...featuresSectionGridData} />
 
       <TestimonialsSection testimonials={testimonials} />
 

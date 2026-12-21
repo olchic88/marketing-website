@@ -1,26 +1,26 @@
 import SectionHeader from "../../ui/SectionHeader/SectionHeader";
-import "./featureSectionGrid.css";
+import "./featuresSectionGrid.css";
 
-export default function FeatureSectionGrid({ features }) {
+export default function FeaturesSectionGrid({ features }) {
   return (
-    <section className="feature-section-grid">
+    <section className="features-section-grid">
       <SectionHeader
         supportingText="Premium abstract images"
         title="Easy access to top quality images"
         subtitle="In a world where storytelling constantly evolves, we lead with groundbreaking images designed for your presentation excellence."
       />
 
-      <ul className="feature-section-grid-features">
+      <ul className="features-section-grid-features">
         {features.map((feature) => (
-          <li className="feature-section-grid-feature" key={feature.id}>
-            <div className="feature-section-grid-feature-icon">
+          <li className="features-section-grid-feature" key={feature.id}>
+            <div className="features-section-grid-feature-icon">
               {feature.icon}
             </div>
-            <div className="feature-section-grid-feature-content">
-              <h3 className="feature-section-grid-feature-content-title">
+            <div className="features-section-grid-feature-content">
+              <h3 className="features-section-grid-feature-content-title">
                 {feature.title}
               </h3>
-              <p className="feature-section-grid-feature-content-text">
+              <p className="features-section-grid-feature-content-text">
                 {feature.text}
               </p>
             </div>

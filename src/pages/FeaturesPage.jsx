@@ -5,8 +5,8 @@ import PageMeta from "../components/PageMeta/PageMeta";
 import HeroSectionFeatures from "../components/sections/HeroSectionFeatures/HeroSectionFeatures";
 import prismFeatureBullets from "../components/sections/HeroSectionFeatures/prismFeatureBullets.webp";
 
-import FeatureSectionGrid from "../components/sections/FeatureSectionGrid/FeatureSectionGrid";
-import { featureSectionGridData } from "../components/sections/FeatureSectionGrid/featureSectionGridData";
+import FeaturesSectionGrid from "../components/sections/FeaturesSectionGrid/FeaturesSectionGrid";
+import { featuresSectionGridData } from "../components/sections/FeaturesSectionGrid/featuresSectionGridData";
 
 import FeaturesSectionImage from "../components/sections/FeaturesSectionImage/FeaturesSectionImage";
 import { featuresSectionImageData } from "../components/sections/FeaturesSectionImage/featuresSectionImageData";
@@ -47,7 +47,7 @@ export default function FeaturesPage() {
         secondaryButtonTo="/about"
       />
 
-      <FeatureSectionGrid {...featureSectionGridData} />
+      <FeaturesSectionGrid {...featuresSectionGridData} />
 
       <FeaturesSectionImage side="right" {...featuresSectionImageData.right} />
       <FeaturesSectionImage side="left" {...featuresSectionImageData.left} />

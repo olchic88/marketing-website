@@ -13,7 +13,7 @@ export default function FeaturesSectionImage({
   height,
 }) {
   return (
-    <section className={`feature-section feature-section-image-${side}`}>
+    <section className={`features-section features-section-image-${side}`}>
       <SectionHeader
         supportingText={supportingText}
         title={title}
@@ -24,23 +24,25 @@ export default function FeaturesSectionImage({
         }
       />
 
-      <div className="feature-section-content">
-        <ul className="feature-section-features">
+      <div className="features-section-content">
+        <ul className="features-section-features">
           {features.map((feature) => (
-            <li key={feature.id} className="feature-section-feature">
-              <div className="feature-section-feature-icon">{feature.icon}</div>
-              <div className="feature-section-feature-content">
-                <h3 className="feature-section-feature-content-title">
+            <li key={feature.id} className="features-section-feature">
+              <div className="features-section-feature-icon">
+                {feature.icon}
+              </div>
+              <div className="features-section-feature-content">
+                <h3 className="features-section-feature-content-title">
                   {feature.title}
                 </h3>
-                <p className="feature-section-feature-content-text">
+                <p className="features-section-feature-content-text">
                   {feature.text}
                 </p>
               </div>
             </li>
           ))}
         </ul>
-        <div className="feature-section-image-wrapper">
+        <div className="features-section-image-wrapper">
           <img src={image} alt={alt} width={width} height={height} />
         </div>
       </div>

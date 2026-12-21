@@ -7,8 +7,8 @@ import prism from "../components/sections/HeroSectionSimple/prism.webp";
 
 import LogoMarqueeSection from "../components/sections/LogoMarqueeSection/LogoMarqueeSection";
 
-import { featureSectionGridData } from "../components/sections/FeatureSectionGrid/featureSectionGridData";
-import FeatureSectionGrid from "../components/sections/FeatureSectionGrid/FeatureSectionGrid";
+import { featuresSectionGridData } from "../components/sections/FeaturesSectionGrid/featuresSectionGridData";
+import FeaturesSectionGrid from "../components/sections/FeaturesSectionGrid/FeaturesSectionGrid";
 
 import FeaturesSectionImage from "../components/sections/FeaturesSectionImage/FeaturesSectionImage";
 import { featuresSectionImageData } from "../components/sections/FeaturesSectionImage/featuresSectionImageData";
@@ -101,7 +101,7 @@ export default function MarketingLandingPage() {
 
       <LogoMarqueeSection />
 
-      <FeatureSectionGrid {...featureSectionGridData} />
+      <FeaturesSectionGrid {...featuresSectionGridData} />
 
       <FeaturesSectionImage side="right" {...featuresSectionImageData.right} />
       <FeaturesSectionImage side="left" {...featuresSectionImageData.left} />

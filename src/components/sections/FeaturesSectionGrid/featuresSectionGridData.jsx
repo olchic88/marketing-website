@@ -1,6 +1,6 @@
 /* удалить первые три строки, тк они есть в SectionHeader? Используется пока что для Tailwind */
 
-export const featureSectionGridData = {
+export const featuresSectionGridData = {
   supportingText: "Premium abstract images",
   title: "Easy access to top quality images",
   subtitle:
