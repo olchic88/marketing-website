@@ -7,7 +7,6 @@ import SectionHeader from "../../ui/SectionHeader/SectionHeader";
 export default function PricingSectionTiers({
   pricingSectionTiersData,
   plan,
-  heading = "h2",
   planHeading = "h3",
 }) {
   const [billingPeriod, setBillingPeriod] = useState("monthly");
@@ -27,10 +26,9 @@ export default function PricingSectionTiers({
   return (
     <section className="pricing-section-tiers">
       <SectionHeader
-        supportingText="Pricing Tiers"
-        title="Fit for all your needs"
-        subtitle="Pick the plan that suits you today and step up as your demands grow - our flexible options have your journey mapped out."
-        heading={heading}
+        supportingText={pricingSectionTiersData.supportingText}
+        title={pricingSectionTiersData.title}
+        subtitle={pricingSectionTiersData.subtitle}
       />
 
       <div className="pricing-section-tiers-content">
