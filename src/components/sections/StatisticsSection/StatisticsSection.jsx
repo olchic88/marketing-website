@@ -2,19 +2,22 @@ import SectionHeader from "../../ui/SectionHeader/SectionHeader";
 import "./statisticsSection.css";
 
 export default function StatisticsSection({
+  supportingText,
+  title,
+  subtitle,
   src,
   alt,
   width,
   height,
   statsTitle,
-  statistics = [], // защита от пустых данных, если после fetch statistics = undefined //
+  statistics = [],
 }) {
   return (
     <section className="statistics-section">
       <SectionHeader
-        supportingText="Statistics"
-        title="More than premium abstract imagery"
-        subtitle="Our platform is more than just as a service to us – it is a catalyst for enriching lives through premium abstract imagery."
+        supportingText={supportingText}
+        title={title}
+        subtitle={subtitle}
       />
 
       <div className="statistics-section-content">
